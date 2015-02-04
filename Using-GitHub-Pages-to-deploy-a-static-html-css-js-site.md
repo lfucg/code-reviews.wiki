@@ -1,0 +1,11 @@
+# Github pages
+## A great way to manage/host static sites for free!
+
+### Let's say your cousin wants you to create a small site for her pet grooming business
+
+* Let's 'fork' a [nice template](http://startbootstrap.com/template-categories/all/) to use. Fork is to copy someone else's repository into your personal space on GitHub. After we fork it, we are able to modify it as our own.
+* We find a [business template](http://startbootstrap.com/template-overviews/modern-business/), click the 'View Source on Github' link and click the 'fork' button on GitHub.
+* Select your personal account to fork the repository to if GitHub asks.
+
+
+
